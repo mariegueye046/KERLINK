@@ -8,7 +8,7 @@
 - README réécrit pour KËRLINK. `LICENSE` retiré : c'était la licence MIT d'Expo, issue du modèle, qui aurait placé le code KËRLINK sous licence libre.
 - Premier commit du dépôt local (branche `main`).
 
-**Vérifié :** 003 appliquée seule sur une base existante (001+002) et 001→003 sur une base vierge, réglage présent (R). Publication sur GitHub : NE (GitHub CLI absent, voir README/instructions).
+**Vérifié :** 003 appliquée seule sur une base existante (001+002) et 001→003 sur une base vierge, réglage présent (R). Publication sur GitHub : R, sur https://github.com/mariegueye046/KERLINK (branche main, commit c821288). À corriger : dépôt **public** et sur un compte personnel, alors que le projet traite des données personnelles (passer en privé ; transférer vers une organisation KËRLINK, art. 16).
 
 ## 2026-12-14 — Nom KËRLINK, profil détaillé, frais de mise en relation
 **Décisions (utilisateur) :** l'application et l'entreprise s'appellent **KËRLINK** (MCE n'est que le référentiel de développement) ; KËRLINK facture des frais de mise en relation ; le client voit la photo, la religion et un profil détaillé de l'aide.
